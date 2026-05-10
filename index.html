@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overly Humble | OvH Survivor Mode</title>
+    <style>
+        /* BASE STYLES */
+        body, html {
+            margin: 0;
+            padding: 0;
+            background-color: #050505;
+            color: #ffffff;
+            font-family: 'Helvetica Neue', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            background: radial-gradient(circle, #1a1a1a 0%, #050505 100%);
+        }
+
+        /* NAV */
+        .hero-nav {
+            position: absolute;
+            top: 0;
+            width: 90%;
+            display: flex;
+            justify-content: space-between;
+            padding: 30px 0;
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            z-index: 10;
+        }
+
+        /* CHROME LOGO EFFECT */
+        .logo {
+            font-weight: 900;
+            font-size: 1.8rem;
+            background: linear-gradient(to bottom, #ffffff 0%, #7c7c7c 50%, #ffffff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* MAIN TITLE */
+        .hero-content {
+            text-align: center;
+            z-index: 2;
+        }
+
+        .hero-title {
+            font-size: clamp(3rem, 15vw, 10rem);
+            margin: 0;
+            letter-spacing: -5px;
+            text-transform: uppercase;
+            background: linear-gradient(to bottom, #f0f0f0 0%, #444 50%, #f0f0f0 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0px 0px 20px rgba(255,255,255,0.1));
+        }
+
+        .hero-subtitle {
+            font-size: 12px;
+            letter-spacing: 8px;
+            color: #666;
+            margin-top: 10px;
+        }
+
+        /* NONCHALANT BUTTON */
+        .hero-btn {
+            display: inline-block;
+            margin-top: 50px;
+            padding: 18px 45px;
+            border: 1px solid #333;
+            color: #fff;
+            text-decoration: none;
+            font-size: 10px;
+            letter-spacing: 4px;
+            transition: 0.5s ease;
+        }
+
+        .hero-btn:hover {
+            border-color: #fff;
+            background: #fff;
+            color: #000;
+        }
+
+        /* GRUNGE OVERLAY */
+        .overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://www.transparenttextures.com/patterns/stardust.png');
+            opacity: 0.1;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <nav class="hero-nav">
+            <div>Collection 01</div>
+            <div class="logo">OvH</div>
+            <div>Cart [0]</div>
+        </nav>
+
+        <div class="hero-content">
+            <h1 class="hero-title">Survivor</h1>
+            <p class="hero-subtitle">OVERLY HUMBLE // EST 2026</p>
+            <a href="#" class="hero-btn">ENTER THE VAULT</a>
+        </div>
+
+        <div class="overlay"></div>
+    </section>
+
+</body>
+</html>
